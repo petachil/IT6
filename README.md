@@ -8,8 +8,12 @@ IT종합설계프로젝트 "이중 Cascaded YOLO와 Resnet 구조의 Sentinel-2 
 
 <br>
 
-NP: 남포
-
 CJ: 청진
 
 NJ: 나진
+
+NP: 남포
+
+<br>
+
+(c) European Space Agency (ESA), "Copernicus Sentinel-2 Data," Copernicus Data Space Ecosystem. [Online]. Available: https://dataspace.copernicus.eu/ 
